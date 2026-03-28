@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services | EPC EnergeX Petroleum Consulting</title>
+  <meta name="description" content="Oil, gas and energy advisory services: reservoir surveillance, field development planning, technical due diligence, market entry, local content partnerships, and technical training. Deep upstream expertise." />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .service-detail {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: start;
+      padding: 72px 0;
+      border-bottom: 1px solid var(--gray-light);
+    }
+    .service-detail:last-child { border-bottom: none; }
+    .service-detail:nth-child(even) .service-detail-text { order: 2; }
+    .service-detail:nth-child(even) .service-detail-visual { order: 1; }
+    @media (max-width: 860px) {
+      .service-detail { grid-template-columns: 1fr; gap:32px; }
+      .service-detail:nth-child(even) .service-detail-text { order: 0; }
+      .service-detail:nth-child(even) .service-detail-visual { order: 0; }
+    }
+
+    .service-number {
+      font-size: 4rem;
+      font-weight: 900;
+      color: var(--gold-pale);
+      line-height: 1;
+      margin-bottom: -8px;
+    }
+
+    .service-visual-box {
+      background: var(--navy);
+      border-radius: 12px;
+      padding: 48px 36px;
+      position: relative;
+      overflow: hidden;
+    }
+    .service-visual-box::before {
+      content: '';
+      position: absolute;
+      top: -40px; right: -40px;
+      width: 200px; height: 200px;
+      background: radial-gradient(circle, rgba(201,160,48,0.15) 0%, transparent 70%);
+    }
+    .service-visual-box .big-icon {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+      display: block;
+    }
+    .service-visual-box h4 {
+      color: var(--gold);
+      font-size: 0.8rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    .service-visual-box ul {
+      list-style: none;
+    }
+    .service-visual-box ul li {
+      color: rgba(255,255,255,0.7);
+      font-size: 0.9rem;
+      padding: 6px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+    .service-visual-box ul li::before {
+      content: '◆';
+      color: var(--gold);
+      font-size: 0.6rem;
+      flex-shrink: 0;
+      margin-top: 5px;
+    }
+    .service-visual-box ul li:last-child { border-bottom: none; }
+
+    /* Services nav */
+    .services-nav {
+      background: var(--off-white);
+      border-bottom: 1px solid var(--gray-light);
+      position: sticky;
+      top: 72px;
+      z-index: 100;
+    }
+    .services-nav-inner {
+      display: flex;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+      scrollbar-width: none;
+    }
+    .services-nav-inner::-webkit-scrollbar { display: none; }
+    .services-nav a {
+      flex-shrink: 0;
+      padding: 14px 20px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--gray);
+      border-bottom: 3px solid transparent;
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+    .services-nav a:hover,
+    .services-nav a.active {
+      color: var(--navy);
+      border-bottom-color: var(--gold);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-wordmark">
+          <div class="logo-brand-name"><span class="epc-part">EPC</span> EnergeX</div>
+          <div class="logo-brand-sub">Petroleum Consulting</div>
+        </div>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <p class="section-label">What We Do</p>
+      <h1>Our Services</h1>
+      <div class="divider"></div>
+      <p>End-to-end oil, gas and energy advisory — from reservoir surveillance and field development to market entry, local content partnerships, and technical training. With deep upstream expertise at the core of everything we do.</p>
+    </div>
+  </section>
+
+  <!-- SERVICES QUICK NAV -->
+  <div class="services-nav">
+    <div class="services-nav-inner">
+      <a href="#performance">Asset Performance</a>
+      <a href="#development">Field Development</a>
+      <a href="#due-diligence">Due Diligence</a>
+      <a href="#market-entry">Market Entry</a>
+      <a href="#local-content">Local Content</a>
+      <a href="#training">Training</a>
+    </div>
+  </div>
+
+  <!-- SERVICES DETAIL -->
+  <section class="section">
+    <div class="container">
+
+      <!-- 01 -->
+      <div class="service-detail fade-up" id="performance">
+        <div class="service-detail-text">
+          <div class="service-number">01</div>
+          <p class="section-label">Reservoir Surveillance</p>
+          <h2 class="section-title">Keep Your Assets Performing</h2>
+          <div class="divider"></div>
+          <p style="margin-bottom:20px;">
+            We monitor your producing fields and wells continuously — tracking performance, flagging risks early, and recommending
+            precise actions that protect production and maximise what you recover from every barrel and cubic foot.
+          </p>
+          <p style="margin-bottom:24px;">
+            Based on our direct experience running the reservoir surveillance programme at Sangomar — Senegal's first deepwater oilfield —
+            we bring a proven methodology to every engagement.
+          </p>
+          <ul class="check-list">
+            <li>Daily and periodic field performance monitoring</li>
+            <li>Pressure-rate-time analysis and decline curve analysis</li>
+            <li>Early risk identification and production optimisation</li>
+            <li>Surveillance reporting for operators and board-level stakeholders</li>
+          </ul>
+        </div>
+        <div class="service-detail-visual">
+          <div class="service-visual-box">
+            <span class="big-icon">⚙️</span>
+            <h4>Deliverables Include</h4>
+            <ul>
+              <li>Field performance monitoring dashboards</li>
+              <li>Production surveillance reports (monthly / quarterly)</li>
+              <li>Risk registers and mitigation recommendations</li>
+              <li>Well intervention opportunity identification</li>
+              <li>Recovery optimisation roadmaps</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- 02 -->
+      <div class="service-detail fade-up" id="development">
+        <div class="service-detail-text">
+          <div class="service-number">02</div>
+          <p class="section-label">Field Development</p>
+          <h2 class="section-title">Turn Discoveries Into Development Plans</h2>
+          <div class="divider"></div>
+          <p style="margin-bottom:20px;">
+            From appraisal to first production, we build the technical roadmap. We assess development concepts, define the optimal
+            development strategy, model the economics, and produce the documentation your board and partners need to move forward with confidence.
+          </p>
+          <p style="margin-bottom:24px;">
+            Our work on Yakaar-Teranga — one of West Africa's largest undeveloped gas discoveries — exemplifies what we deliver:
+            the concept selection report, the full depletion strategy, and the midstream entity structure design.
+          </p>
+          <ul class="check-list">
+            <li>Concept selection and development options analysis</li>
+            <li>Full-field depletion strategy and production forecasting</li>
+            <li>Subsurface uncertainty and risk assessment</li>
+            <li>Economic modelling and investment metrics</li>
+            <li>Midstream structure design and monetisation planning</li>
+          </ul>
+        </div>
+        <div class="service-detail-visual">
+          <div class="service-visual-box">
+            <span class="big-icon">📐</span>
+            <h4>Deliverables Include</h4>
+            <ul>
+              <li>Concept Selection Report (CSR)</li>
+              <li>Field Development Plan (FDP) documentation</li>
+              <li>Full-field simulation and depletion strategy</li>
+              <li>Economic model and NPV / IRR analysis</li>
+              <li>Board and JV partner presentation packages</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- 03 -->
+      <div class="service-detail fade-up" id="due-diligence">
+        <div class="service-detail-text">
+          <div class="service-number">03</div>
+          <p class="section-label">Technical Assessments</p>
+          <h2 class="section-title">Give Investors the Full Picture</h2>
+          <div class="divider"></div>
+          <p style="margin-bottom:20px;">
+            Thinking of acquiring or investing in a Senegalese upstream asset? We deliver clear, independent technical assessments —
+            no jargon, no bias — so you know exactly what you're buying and what it's really worth before you commit.
+          </p>
+          <p style="margin-bottom:24px;">
+            Our independence and firsthand knowledge of Senegal's subsurface gives investors an edge that no desktop review can replicate.
+          </p>
+          <ul class="check-list">
+            <li>Independent reserve and resource assessment</li>
+            <li>Production history analysis and performance review</li>
+            <li>Subsurface risk identification and uncertainty quantification</li>
+            <li>Asset valuation support and economic scenario modelling</li>
+            <li>M&amp;A technical support and data room review</li>
+          </ul>
+        </div>
+        <div class="service-detail-visual">
+          <div class="service-visual-box">
+            <span class="big-icon">🔍</span>
+            <h4>Deliverables Include</h4>
+            <ul>
+              <li>Independent Technical Assessment Report</li>
+              <li>Resource / reserve certification support</li>
+              <li>Risk matrix and sensitivity analysis</li>
+              <li>Asset valuation summary</li>
+              <li>Investment recommendation brief</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- 04 -->
+      <div class="service-detail fade-up" id="market-entry">
+        <div class="service-detail-text">
+          <div class="service-number">04</div>
+          <p class="section-label">Market Entry</p>
+          <h2 class="section-title">Open Doors in Senegal's Oil &amp; Gas Market</h2>
+          <div class="divider"></div>
+          <p style="margin-bottom:20px;">
+            Senegal's upstream sector is not easy to navigate from the outside. We do the groundwork: engaging PETROSEN, identifying
+            the right local partners, understanding the regulatory landscape, and connecting international companies with the right people at the right time.
+          </p>
+          <p style="margin-bottom:24px;">
+            Our personal relationships within PETROSEN, our regulatory knowledge, and our standing as a fully registered Senegalese company
+            give international firms an inside track that would otherwise take years to build.
+          </p>
+          <ul class="check-list">
+            <li>PETROSEN engagement and relationship facilitation</li>
+            <li>Regulatory and licensing landscape analysis</li>
+            <li>Local partner identification and vetting</li>
+            <li>Tender and procurement opportunity monitoring</li>
+            <li>Market intelligence and strategic advisory</li>
+          </ul>
+        </div>
+        <div class="service-detail-visual">
+          <div class="service-visual-box">
+            <span class="big-icon">🌍</span>
+            <h4>Deliverables Include</h4>
+            <ul>
+              <li>Senegal upstream market entry briefing</li>
+              <li>Regulatory and licensing framework review</li>
+              <li>Local partner shortlist and due diligence summary</li>
+              <li>PETROSEN engagement plan and introductions</li>
+              <li>Ongoing market intelligence subscription</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- 05 -->
+      <div class="service-detail fade-up" id="local-content">
+        <div class="service-detail-text">
+          <div class="service-number">05</div>
+          <p class="section-label">PETROSEN Contracts</p>
+          <h2 class="section-title">Compete for PETROSEN Contracts — Together</h2>
+          <div class="divider"></div>
+          <p style="margin-bottom:20px;">
+            Senegal's local content law requires a credible local partner on every contract. We team with international technical firms
+            to form winning bids: you bring the global expertise, we bring the local standing, relationships, and technical co-execution.
+          </p>
+          <p style="margin-bottom:24px;">
+            We are engineers, not brokers. We contribute real technical work, making your bid stronger on paper and in execution.
+          </p>
+          <ul class="check-list">
+            <li>Fully registered Senegalese company — legal local content compliance</li>
+            <li>Bid strategy development and proposal writing</li>
+            <li>Technical scope co-development and co-execution</li>
+            <li>PETROSEN pre-qualification and relationship support</li>
+            <li>Contract execution and in-country management</li>
+          </ul>
+        </div>
+        <div class="service-detail-visual">
+          <div class="service-visual-box">
+            <span class="big-icon">🤝</span>
+            <h4>What We Bring</h4>
+            <ul>
+              <li>Legal local content standing for PETROSEN contracts</li>
+              <li>PETROSEN relationships — people, process, priorities</li>
+              <li>Real technical co-execution (not just a name on a bid)</li>
+              <li>Real-time tender intelligence and opportunity alerts</li>
+              <li>Always on the ground — no time zones, no delays</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- 06 -->
+      <div class="service-detail fade-up" id="training">
+        <div class="service-detail-text">
+          <div class="service-number">06</div>
+          <p class="section-label">Capability Building</p>
+          <h2 class="section-title">Build Your Team's In-House Capability</h2>
+          <div class="divider"></div>
+          <p style="margin-bottom:20px;">
+            We design and deliver practical training programmes for operator teams and NOC professionals — bridging the gap between
+            textbook knowledge and real upstream decision-making in West Africa.
+          </p>
+          <p style="margin-bottom:24px;">
+            As a product of Senegal's first petroleum engineering class and IFP Training, our founder brings a rare combination of
+            world-class technical training and firsthand operational experience to every course.
+          </p>
+          <ul class="check-list">
+            <li>Reservoir engineering fundamentals and applied methods</li>
+            <li>Field development planning workshops</li>
+            <li>Production surveillance and data interpretation</li>
+            <li>Deepwater field-specific case studies (Senegal focus)</li>
+            <li>Bespoke training programmes for NOC teams</li>
+          </ul>
+        </div>
+        <div class="service-detail-visual">
+          <div class="service-visual-box">
+            <span class="big-icon">🎓</span>
+            <h4>Training Formats</h4>
+            <ul>
+              <li>On-site training at operator / NOC offices in Dakar</li>
+              <li>Virtual instructor-led sessions</li>
+              <li>Short-form technical workshops (1–3 days)</li>
+              <li>Structured capability development programmes</li>
+              <li>Case-study based learning using real Senegal data</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Discuss Your Requirements</h2>
+      <p>Every engagement is tailored. Tell us what you're working on and we'll outline how we can help.</p>
+      <div class="cta-buttons">
+        <a href="contact.html" class="btn btn-gold">Get In Touch</a>
+        <a href="projects.html" class="btn btn-outline">See Our Projects</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo logo-footer" style="margin-bottom:14px;">
+                <div class="logo-wordmark">
+              <div class="logo-brand-name"><span class="epc-part">EPC</span> EnergeX</div>
+              <div class="logo-brand-sub">Petroleum Consulting</div>
+              <div class="logo-tagline">Driven by Energy, Fueling Growth, Inspiring Success</div>
+            </div>
+          </div>
+          <p>EPC EnergeX Petroleum Consulting is an oil, gas and energy advisory firm with deep upstream expertise and firsthand experience across Senegal's most significant assets.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="mailto:energex.epc@gmail.com">energex.epc@gmail.com</a>
+          <a href="tel:+14695787906">+1 469 578 7906</a>
+          <a href="tel:+221773856735">+221 77 385 67 35</a>
+          <a href="https://linkedin.com/in/modou-mbackéfall" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2025 EPC EnergeX Petroleum Consulting. All rights reserved.</span>
+        <span>Driven by Energy, Fueling Growth, Inspiring Success</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

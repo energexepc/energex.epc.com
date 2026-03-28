@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | EPC EnergeX Petroleum Consulting</title>
+  <meta name="description" content="Learn about EPC EnergeX – an oil, gas and energy advisory firm with deep upstream expertise and firsthand experience in Senegal's energy sector." />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .profile-card {
+      background: var(--navy);
+      border-radius: 14px;
+      overflow: hidden;
+      color: var(--white);
+    }
+    .profile-header {
+      background: linear-gradient(135deg, var(--navy-dark), var(--navy-mid));
+      padding: 44px 40px 36px;
+      border-bottom: 3px solid var(--gold);
+      position: relative;
+    }
+    .profile-header::after {
+      content: '';
+      position: absolute;
+      top: -60px; right: -60px;
+      width: 260px; height: 260px;
+      background: radial-gradient(circle, rgba(201,160,48,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .profile-name {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 6px;
+    }
+    .profile-title {
+      color: var(--gold);
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .profile-body { padding: 36px 40px; }
+    .profile-body .cred-label { color: var(--gold); }
+    .profile-body .cred-value { color: rgba(255,255,255,0.7); }
+    .profile-body .cred-row { border-bottom-color: rgba(255,255,255,0.08); }
+
+    /* Values grid */
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1px;
+      background: rgba(255,255,255,0.07);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .value-box {
+      background: var(--navy);
+      padding: 36px 28px;
+      text-align: center;
+      transition: var(--transition);
+    }
+    .value-box:hover { background: var(--navy-mid); }
+    .value-icon { font-size: 2rem; margin-bottom: 14px; }
+    .value-box h4 { color: var(--gold); font-size: 0.95rem; margin-bottom: 10px; }
+    .value-box p  { color: rgba(255,255,255,0.55); font-size: 0.88rem; }
+    @media (max-width: 860px) { .values-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 480px) { .values-grid { grid-template-columns: 1fr; } }
+
+    /* Credo banner */
+    .credo-banner {
+      background: linear-gradient(135deg, var(--gold) 0%, #b8881f 100%);
+      padding: 60px 0;
+      text-align: center;
+    }
+    .credo-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: rgba(0,0,0,0.5);
+      margin-bottom: 16px;
+    }
+    .credo-text {
+      font-size: clamp(1.5rem, 3.5vw, 2.6rem);
+      font-weight: 900;
+      color: var(--navy-dark);
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+    }
+    .credo-text em {
+      font-style: normal;
+      border-bottom: 3px solid rgba(0,0,0,0.2);
+    }
+
+    .partner-box {
+      background: var(--gold-pale);
+      border: 2px solid var(--gold);
+      border-radius: 10px;
+      padding: 32px 36px;
+    }
+    .partner-box h3 { color: var(--navy); margin-bottom: 16px; }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-wordmark">
+          <div class="logo-brand-name"><span class="epc-part">EPC</span> EnergeX</div>
+          <div class="logo-brand-sub">Petroleum Consulting</div>
+        </div>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <p class="section-label">About EPC EnergeX</p>
+      <h1>Who We Are</h1>
+      <div class="divider"></div>
+      <p>A boutique oil, gas and energy advisory firm built on direct, senior-level experience inside Senegal's industry — with deep upstream expertise, from the very beginning.</p>
+    </div>
+  </section>
+
+  <!-- COMPANY OVERVIEW -->
+  <section class="section">
+    <div class="container">
+      <div class="grid-2-1 fade-up">
+        <div>
+          <p class="section-label">Our Story</p>
+          <h2 class="section-title">Built From Inside the Industry</h2>
+          <div class="divider"></div>
+          <p style="margin-bottom:18px;">
+            EPC EnergeX Petroleum Consulting is an oil, gas and energy advisory firm built on firsthand experience inside Senegal's energy sector —
+            with deep upstream expertise at its core. We help national oil companies, local authorities, investors, and international companies
+            make better decisions, enter the market with confidence, and unlock the full value of their energy opportunities.
+          </p>
+          <p style="margin-bottom:18px;">
+            Our lead consultant was among the first engineers deployed on both Sangomar — Senegal's first deepwater oilfield — and the GTA gas
+            field. We spent years inside PETROSEN E&P building the technical foundations of what is now the country's most strategic energy portfolio.
+          </p>
+          <p>
+            We are not brokers. We are engineers. Every engagement is led directly by our founder — no juniors, no account managers — delivering
+            senior expertise, fast, with full accountability.
+          </p>
+        </div>
+        <div>
+          <div class="stats-row" style="flex-direction:column; border-radius:10px; overflow:hidden;">
+            <div class="stat-item" style="border-right:none; border-bottom:1px solid rgba(255,255,255,0.08);">
+              <div class="stat-number">7+</div>
+              <div class="stat-label">Years Upstream Experience</div>
+            </div>
+            <div class="stat-item" style="border-right:none; border-bottom:1px solid rgba(255,255,255,0.08);">
+              <div class="stat-number">5+</div>
+              <div class="stat-label">Years Inside PETROSEN E&P</div>
+            </div>
+            <div class="stat-item" style="border-right:none; border-bottom:1px solid rgba(255,255,255,0.08);">
+              <div class="stat-number">2</div>
+              <div class="stat-label">M.Sc. Degrees</div>
+            </div>
+            <div class="stat-item" style="border-right:none;">
+              <div class="stat-number">3</div>
+              <div class="stat-label">International Operators</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREDO BANNER -->
+  <div class="credo-banner">
+    <div class="container">
+      <div class="credo-label">Our Credo</div>
+      <div class="credo-text">
+        <em>Driven by Energy</em> &nbsp;·&nbsp; <em>Fueling Growth</em> &nbsp;·&nbsp; <em>Inspiring Success</em>
+      </div>
+    </div>
+  </div>
+
+  <!-- OUR VALUES -->
+  <section class="section" style="background:var(--navy);">
+    <div class="container">
+      <div class="text-center fade-up" style="max-width:580px; margin:0 auto 52px;">
+        <p class="section-label" style="color:rgba(201,160,48,0.8);">What Guides Us</p>
+        <h2 style="color:var(--white);">Our Values</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="values-grid">
+        <div class="value-box fade-up delay-1">
+          <div class="value-icon">⭐</div>
+          <h4>Excellence</h4>
+          <p>The highest standard of technical work on every engagement — no compromise on quality or rigour, ever.</p>
+        </div>
+        <div class="value-box fade-up delay-2">
+          <div class="value-icon">💡</div>
+          <h4>Innovation</h4>
+          <p>Fresh perspectives and rigorous analytical approaches to complex oil &amp; gas challenges, driven by data and dynamic thinking.</p>
+        </div>
+        <div class="value-box fade-up delay-3">
+          <div class="value-icon">🤝</div>
+          <h4>Commitment</h4>
+          <p>Fully invested in every client's outcome — personal leadership and full accountability, from first meeting to final deliverable.</p>
+        </div>
+        <div class="value-box fade-up delay-4">
+          <div class="value-icon">🔐</div>
+          <h4>Integrity</h4>
+          <p>Independent, honest, and transparent in every assessment. We tell you what you need to hear, not what you want to hear.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="section" style="background:var(--off-white); padding-top:0;">
+    <div class="container">
+      <div class="text-center fade-up" style="max-width:580px; margin:0 auto 52px;">
+        <p class="section-label">Our Edge</p>
+        <h2 class="section-title">Why Choose EPC EnergeX</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="grid-2">
+        <div class="why-item fade-up delay-1">
+          <div class="why-icon">🛢️</div>
+          <div>
+            <h4>We Were There From Day One</h4>
+            <p>Our lead consultant was among the first engineers on both Sangomar oilfield and the GTA gas field — Senegal's only two producing upstream assets.</p>
+          </div>
+        </div>
+        <div class="why-item fade-up delay-2">
+          <div class="why-icon">🌊</div>
+          <div>
+            <h4>Unmatched Yakaar-Teranga Depth</h4>
+            <p>No one has spent more time on Yakaar-Teranga than we have. We built the full depletion strategy, designed the midstream entity structure, and authored the concept selection report.</p>
+          </div>
+        </div>
+        <div class="why-item fade-up delay-1">
+          <div class="why-icon">🏛️</div>
+          <div>
+            <h4>Inside Knowledge of PETROSEN</h4>
+            <p>We spent 5+ years inside PETROSEN E&P. We understand how decisions are made, who the key people are, and how to position international companies for success.</p>
+          </div>
+        </div>
+        <div class="why-item fade-up delay-2">
+          <div class="why-icon">🎓</div>
+          <div>
+            <h4>A Pioneer of Petroleum Engineering in Senegal</h4>
+            <p>Our founder is part of the inaugural batch of petroleum engineers ever formally trained in Senegal, graduating from INPG's first-ever petroleum engineering programme.</p>
+          </div>
+        </div>
+        <div class="why-item fade-up delay-1">
+          <div class="why-icon">🌍</div>
+          <div>
+            <h4>International Experience, In-Country Presence</h4>
+            <p>Experience with Kosmos Energy (USA) and Petronas (Malaysia) brings a global operator mindset — combined with in-country presence that means we are always available and always accountable.</p>
+          </div>
+        </div>
+        <div class="why-item fade-up delay-2">
+          <div class="why-icon">⭐</div>
+          <div>
+            <h4>Boutique Firm. Senior Access. Zero Overhead.</h4>
+            <p>Every engagement is led personally by our founder. No juniors. No account managers. Just direct senior expertise — fast.</p>
+          </div>
+        </div>
+        <div class="why-item fade-up delay-1">
+          <div class="why-icon">🏆</div>
+          <div>
+            <h4>World-Class Training, Local Roots</h4>
+            <p>Trained by IFP Training — one of the world's most respected petroleum engineering institutions — right here in Dakar, combining global standards with deep local understanding.</p>
+          </div>
+        </div>
+        <div class="why-item fade-up delay-2">
+          <div class="why-icon">📊</div>
+          <div>
+            <h4>Two Masters. One Mission.</h4>
+            <p>An M.Sc. in Petroleum Engineering and an M.Sc. in Geological Engineering give us a complete subsurface perspective — from rock to reservoir to field economics.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEAD CONSULTANT -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center fade-up" style="max-width:560px; margin:0 auto 52px;">
+        <p class="section-label">The Person Behind the Work</p>
+        <h2 class="section-title">Lead Consultant Credentials</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="grid-1-2 fade-up">
+        <div>
+          <div class="profile-card">
+            <div class="profile-header">
+              <div class="profile-name">Modou Mbacké Fall</div>
+              <div class="profile-title">Founder &amp; Lead Consultant</div>
+            </div>
+            <div class="profile-body">
+              <div class="cred-row">
+                <div class="cred-label">Education</div>
+                <div class="cred-value">
+                  M.Sc. Petroleum Engineering — INPG, Senegal (Inaugural Class)<br/>
+                  M.Sc. Geological Engineering — IST, Dakar<br/>
+                  Adv. M.Sc. IFP Training Diploma — Petroleum Engineering, Dakar
+                </div>
+              </div>
+              <div class="cred-row">
+                <div class="cred-label">Experience</div>
+                <div class="cred-value">7+ years upstream oil &amp; gas across reservoir management, field development, and offshore operations with PETROSEN E&P, Kosmos Energy, and Petronas</div>
+              </div>
+              <div class="cred-row">
+                <div class="cred-label">Safety</div>
+                <div class="cred-value">FOET (valid Aug 2029) | IMIST (valid Apr 2028) | H₂S Certified | BOSIET</div>
+              </div>
+              <div class="cred-row">
+                <div class="cred-label">Languages</div>
+                <div class="cred-value">French — Native | English — Fluent (TOEFL iBT 91)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <p class="section-label">Career Highlights</p>
+          <h3 class="navy-text" style="margin-bottom:8px;">7+ Years Across Senegal's Most Strategic Assets</h3>
+          <div class="divider"></div>
+          <p style="margin-bottom:24px;">
+            Modou Mbacké Fall is among the first petroleum engineers formally trained in Senegal,
+            part of the inaugural class at INPG's petroleum engineering programme. His career spans
+            the full upstream lifecycle — from appraisal and development planning to reservoir surveillance
+            and production optimisation.
+          </p>
+          <div class="check-list">
+            <li>First engineer cohort on Sangomar Field — Senegal's first deepwater producing oilfield</li>
+            <li>Authored the Yakaar-Teranga concept selection report and built its full depletion strategy</li>
+            <li>5+ years inside PETROSEN E&P with direct access to decision-makers</li>
+            <li>Deepwater appraisal work with Kosmos Energy in the Mauritania-Senegal Basin</li>
+            <li>Production &amp; compression optimisation with Petronas Carigali in Malaysia</li>
+            <li>IFP Training certified — one of the world's top petroleum engineering institutions</li>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNERSHIP OFFER -->
+  <section class="section" style="background:var(--off-white); padding-top:0;">
+    <div class="container">
+      <div class="partner-box fade-up">
+        <h3>Let's Build Something Together</h3>
+        <p style="color:var(--gray); margin-bottom:24px; max-width:700px;">
+          We are actively looking for international subsurface firms, technology providers, and investors to partner with.
+          As your Senegal local partner, EPC EnergeX brings the full package:
+        </p>
+        <div class="grid-2" style="gap:16px; margin-bottom:28px;">
+          <ul class="check-list">
+            <li>Legal local content standing — fully registered Senegalese company</li>
+            <li>PETROSEN relationships — people, process, and priorities</li>
+            <li>Technical co-execution — real engineering work, not brokerage</li>
+          </ul>
+          <ul class="check-list">
+            <li>Market intelligence — upcoming tenders and opportunities</li>
+            <li>In-country presence — always available, no time zones, no delays</li>
+            <li>Gateway to PETROSEN contracts and local content compliance</li>
+          </ul>
+        </div>
+        <a href="contact.html" class="btn btn-navy">Start a Conversation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Ready to Work Together?</h2>
+      <p>Whether you're entering Senegal's market, evaluating an asset, or looking for a credible local technical partner — let's talk.</p>
+      <div class="cta-buttons">
+        <a href="contact.html" class="btn btn-gold">Contact Us</a>
+        <a href="services.html" class="btn btn-outline">Our Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo logo-footer" style="margin-bottom:14px;">
+                <div class="logo-wordmark">
+              <div class="logo-brand-name"><span class="epc-part">EPC</span> EnergeX</div>
+              <div class="logo-brand-sub">Petroleum Consulting</div>
+              <div class="logo-tagline">Driven by Energy, Fueling Growth, Inspiring Success</div>
+            </div>
+          </div>
+          <p>EPC EnergeX Petroleum Consulting is an oil, gas and energy advisory firm with deep upstream expertise and firsthand experience across Senegal's most significant assets. Your trusted partner for complex energy engagements.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="mailto:energex.epc@gmail.com">energex.epc@gmail.com</a>
+          <a href="tel:+14695787906">+1 469 578 7906</a>
+          <a href="tel:+221773856735">+221 77 385 67 35</a>
+          <a href="https://linkedin.com/in/modou-mbackéfall" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2025 EPC EnergeX Petroleum Consulting. All rights reserved.</span>
+        <span>Driven by Energy, Fueling Growth, Inspiring Success</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

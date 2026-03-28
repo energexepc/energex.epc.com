@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EPC EnergeX Petroleum Consulting | Oil, Gas &amp; Energy Advisory</title>
+  <meta name="description" content="EPC EnergeX Petroleum Consulting – oil, gas and energy advisory with deep upstream expertise. Reservoir management, field development, technical due diligence, market entry and local content partnerships." />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* ---- HOME-SPECIFIC STYLES ---- */
+
+    /* Hero */
+    .hero {
+      min-height: 100vh;
+      background: var(--navy-dark);
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      padding-top: 72px;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse at 70% 50%, rgba(201,160,48,0.08) 0%, transparent 60%),
+        radial-gradient(ellipse at 10% 80%, rgba(36,61,106,0.6) 0%, transparent 50%),
+        linear-gradient(135deg, #152240 0%, #1e3054 60%, #243d6a 100%);
+    }
+    /* Decorative geometric lines */
+    .hero-lines {
+      position: absolute;
+      top: 0; right: 0;
+      width: 55%;
+      height: 100%;
+      overflow: hidden;
+      pointer-events: none;
+    }
+    .hero-lines svg { width: 100%; height: 100%; }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 700px;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(201,160,48,0.15);
+      border: 1px solid rgba(201,160,48,0.3);
+      color: var(--gold);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 7px 16px;
+      border-radius: 30px;
+      margin-bottom: 28px;
+    }
+    .hero-badge span { width: 6px; height: 6px; background: var(--gold); border-radius: 50%; }
+    .hero h1 {
+      color: var(--white);
+      margin-bottom: 12px;
+      font-size: clamp(2.2rem, 4.5vw, 3.4rem);
+    }
+    .hero h1 em {
+      font-style: normal;
+      color: var(--gold);
+    }
+    .hero-tagline {
+      font-size: 1.05rem;
+      color: rgba(255,255,255,0.55);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      font-weight: 400;
+    }
+    .hero-desc {
+      color: rgba(255,255,255,0.72);
+      font-size: 1.08rem;
+      line-height: 1.85;
+      max-width: 580px;
+      margin-bottom: 40px;
+    }
+    .hero-buttons { display: flex; gap: 16px; flex-wrap: wrap; }
+    .hero-scroll {
+      position: absolute;
+      bottom: 36px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: rgba(255,255,255,0.4);
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      animation: bounce 2.4s infinite;
+    }
+    .hero-scroll svg { width: 20px; height: 20px; }
+    @keyframes bounce {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50%       { transform: translateX(-50%) translateY(8px); }
+    }
+
+    /* Intro strip */
+    .intro-strip {
+      background: var(--off-white);
+      padding: 0;
+    }
+    .intro-strip .container {
+      padding-top: 0;
+      padding-bottom: 0;
+      transform: translateY(-1px);
+    }
+
+    /* Services preview */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    @media (max-width: 900px) { .services-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .services-grid { grid-template-columns: 1fr; } }
+
+    /* Why strip */
+    .why-strip {
+      background: var(--navy);
+      padding: 90px 0;
+    }
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1px;
+      background: rgba(255,255,255,0.07);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .why-box {
+      background: var(--navy);
+      padding: 36px 28px;
+      text-align: center;
+      transition: var(--transition);
+    }
+    .why-box:hover { background: var(--navy-mid); }
+    .why-box-icon { font-size: 2rem; margin-bottom: 14px; }
+    .why-box h4 { color: var(--gold); font-size: 0.95rem; margin-bottom: 10px; }
+    .why-box p  { color: rgba(255,255,255,0.55); font-size: 0.88rem; }
+    @media (max-width: 860px) { .why-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 480px) { .why-grid { grid-template-columns: 1fr; } }
+
+    /* Projects teaser */
+    .projects-teaser { background: var(--off-white); }
+    .project-mini {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    @media (max-width: 860px) { .project-mini { grid-template-columns: 1fr; } }
+
+    /* deliverables mini grid */
+    @media (max-width: 860px) {
+      .projects-teaser .container > div[style*="grid-template-columns:repeat(3,1fr)"] {
+        grid-template-columns: 1fr !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-wordmark">
+          <div class="logo-brand-name"><span class="epc-part">EPC</span> EnergeX</div>
+          <div class="logo-brand-sub">Petroleum Consulting</div>
+        </div>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-lines">
+      <svg viewBox="0 0 600 700" preserveAspectRatio="xMidYMid slice">
+        <line x1="500" y1="0" x2="100" y2="700" stroke="rgba(201,160,48,0.08)" stroke-width="1.5"/>
+        <line x1="560" y1="0" x2="160" y2="700" stroke="rgba(201,160,48,0.05)" stroke-width="1"/>
+        <line x1="440" y1="0" x2="40"  y2="700" stroke="rgba(201,160,48,0.05)" stroke-width="1"/>
+        <circle cx="460" cy="200" r="160" stroke="rgba(201,160,48,0.06)" stroke-width="1.5" fill="none"/>
+        <circle cx="460" cy="200" r="100" stroke="rgba(201,160,48,0.08)" stroke-width="1" fill="none"/>
+        <circle cx="460" cy="200" r="50"  stroke="rgba(201,160,48,0.1)"  stroke-width="1" fill="none"/>
+      </svg>
+    </div>
+    <div class="container">
+      <div class="hero-content fade-up">
+        <div class="hero-tagline">Driven by Energy, Fueling Growth, Inspiring Success</div>
+        <h1>Your Trusted <em>Oil, Gas</em> &amp; Energy Partner</h1>
+        <p class="hero-desc">
+          An advisory firm built on firsthand experience inside the oil &amp; gas and energy sector —
+          with deep upstream expertise. We help NOCs, investors, and local or foreign companies make
+          better decisions, navigate complex energy markets, and unlock the full value of their
+          opportunities — with a partner who has been there from day one.
+        </p>
+        <div class="hero-buttons">
+          <a href="services.html" class="btn btn-gold">Our Services</a>
+          <a href="contact.html" class="btn btn-outline">Get In Touch</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 3a1 1 0 011 1v10.586l2.293-2.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 111.414-1.414L9 14.586V4a1 1 0 011-1z" clip-rule="evenodd"/></svg>
+    </div>
+  </section>
+
+  <!-- ===================== STATS ===================== -->
+  <section class="section-sm" style="background: var(--off-white);">
+    <div class="container">
+      <div class="stats-row fade-up">
+        <div class="stat-item">
+          <div class="stat-number">7+</div>
+          <div class="stat-label">Years Upstream Experience</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">5</div>
+          <div class="stat-label">Key Projects Delivered</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">2</div>
+          <div class="stat-label">Producing Fields Served</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">1st</div>
+          <div class="stat-label">Inaugural PE Class in Senegal</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section class="section" style="background: var(--white);">
+    <div class="container">
+      <div class="text-center fade-up" style="max-width: 620px; margin: 0 auto 56px;">
+        <p class="section-label">What We Do</p>
+        <h2 class="section-title">End-to-End Oil, Gas &amp; Energy Advisory</h2>
+        <div class="divider divider-center"></div>
+        <p>From reservoir surveillance to market entry, we deliver technical expertise and local access across oil, gas and energy — with a proven record on upstream that sets us apart.</p>
+      </div>
+      <div class="services-grid">
+        <div class="card card-accent fade-up delay-1">
+          <div class="card-icon">⚙️</div>
+          <h3>Asset Performance</h3>
+          <p>Continuous monitoring of your producing fields and wells — tracking performance, flagging risks early, and maximising recovery from every barrel and cubic foot.</p>
+          <a href="services.html#performance" style="color:var(--gold); font-size:0.88rem; font-weight:600; display:inline-flex; align-items:center; gap:4px; margin-top:16px;">Learn more →</a>
+        </div>
+        <div class="card card-accent fade-up delay-2">
+          <div class="card-icon">📐</div>
+          <h3>Field Development Planning</h3>
+          <p>From appraisal to first production — concept assessment, development strategy, economic modelling, and the documentation your board needs to move forward.</p>
+          <a href="services.html#development" style="color:var(--gold); font-size:0.88rem; font-weight:600; display:inline-flex; align-items:center; gap:4px; margin-top:16px;">Learn more →</a>
+        </div>
+        <div class="card card-accent fade-up delay-3">
+          <div class="card-icon">🔍</div>
+          <h3>Technical Due Diligence</h3>
+          <p>Clear, independent technical assessments for acquisitions and investments — no jargon, no bias — so you know exactly what you're buying before you commit.</p>
+          <a href="services.html#due-diligence" style="color:var(--gold); font-size:0.88rem; font-weight:600; display:inline-flex; align-items:center; gap:4px; margin-top:16px;">Learn more →</a>
+        </div>
+        <div class="card card-accent fade-up delay-1">
+          <div class="card-icon">🌍</div>
+          <h3>Market Entry — Senegal</h3>
+          <p>We do the groundwork: engaging PETROSEN, identifying local partners, navigating the regulatory landscape, and connecting you with the right people at the right time.</p>
+          <a href="services.html#market-entry" style="color:var(--gold); font-size:0.88rem; font-weight:600; display:inline-flex; align-items:center; gap:4px; margin-top:16px;">Learn more →</a>
+        </div>
+        <div class="card card-accent fade-up delay-2">
+          <div class="card-icon">🤝</div>
+          <h3>Local Content Partnerships</h3>
+          <p>Senegal's local content law requires a credible local partner. We team with international firms to form winning bids — you bring global expertise, we bring local standing.</p>
+          <a href="services.html#local-content" style="color:var(--gold); font-size:0.88rem; font-weight:600; display:inline-flex; align-items:center; gap:4px; margin-top:16px;">Learn more →</a>
+        </div>
+        <div class="card card-accent fade-up delay-3">
+          <div class="card-icon">🎓</div>
+          <h3>Technical Training</h3>
+          <p>Practical training programmes for operator teams and NOC professionals — bridging the gap between textbook knowledge and real upstream decision-making in West Africa.</p>
+          <a href="services.html#training" style="color:var(--gold); font-size:0.88rem; font-weight:600; display:inline-flex; align-items:center; gap:4px; margin-top:16px;">Learn more →</a>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top:44px;">
+        <a href="services.html" class="btn btn-navy">View All Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== WHY US ===================== -->
+  <section class="why-strip">
+    <div class="container">
+      <div class="text-center fade-up" style="max-width: 580px; margin: 0 auto 52px;">
+        <p class="section-label" style="color:rgba(201,160,48,0.8);">Why EPC EnergeX</p>
+        <h2 style="color:var(--white);">An Edge You Can't Hire Elsewhere</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="why-grid">
+        <div class="why-box fade-up delay-1">
+          <div class="why-box-icon">🛢️</div>
+          <h4>Day-One Presence</h4>
+          <p>On Sangomar and GTA from the very start — Senegal's only two producing upstream assets.</p>
+        </div>
+        <div class="why-box fade-up delay-2">
+          <div class="why-box-icon">🏛️</div>
+          <h4>Inside PETROSEN</h4>
+          <p>5+ years inside PETROSEN E&P. We know the decision-makers, the process, and the priorities.</p>
+        </div>
+        <div class="why-box fade-up delay-3">
+          <div class="why-box-icon">🎓</div>
+          <h4>Pioneer Engineer</h4>
+          <p>Inaugural class of petroleum engineers trained in Senegal — credibility no foreign firm can match.</p>
+        </div>
+        <div class="why-box fade-up delay-4">
+          <div class="why-box-icon">⭐</div>
+          <h4>Senior. Direct. Fast.</h4>
+          <p>Every engagement is led personally by our founder. No juniors. No account managers.</p>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top:44px;">
+        <a href="about.html" class="btn btn-outline">Our Full Story</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DELIVERABLES & PROJECTS TEASER ===================== -->
+  <section class="section projects-teaser">
+    <div class="container">
+      <div class="text-center fade-up" style="max-width: 620px; margin: 0 auto 52px;">
+        <p class="section-label">Research &amp; Experience</p>
+        <h2 class="section-title">Deliverables, Publications &amp; Projects</h2>
+        <div class="divider divider-center"></div>
+        <p>Original technical studies and peer-reviewed research on Senegal's upstream sector, alongside hands-on project experience across the basin's most significant assets.</p>
+      </div>
+
+      <!-- Deliverables mini cards -->
+      <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-bottom:48px;">
+
+        <div class="project-card fade-up delay-1" style="border-top:3px solid var(--gold);">
+          <div class="project-card-header" style="padding-bottom:16px;">
+            <div style="font-size:0.7rem; font-weight:700; color:var(--gold); letter-spacing:0.1em; text-transform:uppercase; margin-bottom:8px;">📄 Technical Study</div>
+            <h3 style="font-size:1rem;">Rethinking Connectivity across the Senegalese Basin</h3>
+            <div class="project-client">GTA · Sangomar · Yakaar-Teranga &bull; Feb 2026</div>
+          </div>
+          <div class="project-card-body">
+            <p style="font-size:0.88rem;">Basin-wide synthesis of live surveillance data from GTA and Sangomar with direct implications for Yakaar-Teranga development potential. Hundreds of MMbbls STOIIP uplift documented.</p>
+            <a href="projects.html" style="color:var(--gold); font-size:0.83rem; font-weight:600; display:inline-flex; align-items:center; gap:4px; margin-top:14px;">View teaser &amp; request access →</a>
+          </div>
+        </div>
+
+        <div class="project-card fade-up delay-2" style="border-top:3px solid var(--gold);">
+          <div class="project-card-header" style="padding-bottom:16px;">
+            <div style="font-size:0.7rem; font-weight:700; color:var(--gold); letter-spacing:0.1em; text-transform:uppercase; margin-bottom:8px;">📊 Feasibility Study</div>
+            <h3 style="font-size:1rem;">YT Domestic Gas Development Feasibility Study</h3>
+            <div class="project-client">Yakaar-Teranga · Senegal &bull; Jan 2026</div>
+          </div>
+          <div class="project-card-body">
+            <p style="font-size:0.88rem;">Independent assessment of technical feasibility and the path to first gas. ~29 TCF GIIP, $1.7Bn to first gas, 6-year payback, Q4 2026 FID target.</p>
+            <a href="projects.html" style="color:var(--gold); font-size:0.83rem; font-weight:600; display:inline-flex; align-items:center; gap:4px; margin-top:14px;">View teaser &amp; request access →</a>
+          </div>
+        </div>
+
+        <div class="project-card fade-up delay-3" style="border-top:3px solid #7baaf7;">
+          <div class="project-card-header" style="padding-bottom:16px;">
+            <div style="font-size:0.7rem; font-weight:700; color:#7baaf7; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:8px;">📝 Peer-Reviewed Article</div>
+            <h3 style="font-size:1rem;">Rethinking Reservoir Connectivity in Deep-Water Turbidite Systems</h3>
+            <div class="project-client">Senegalese Basin &bull; Feb 2026</div>
+          </div>
+          <div class="project-card-body">
+            <p style="font-size:0.88rem;">When dynamic data overrides static assumptions. DHPG surveillance demonstrates that features interpreted as sealing barriers at appraisal behave as baffles at field scale.</p>
+            <a href="projects.html" style="color:var(--gold); font-size:0.83rem; font-weight:600; display:inline-flex; align-items:center; gap:4px; margin-top:14px;">Read abstract &amp; request access →</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="text-center">
+        <a href="projects.html" class="btn btn-navy">All Deliverables, Publications &amp; Projects</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA BANNER ===================== -->
+  <section class="cta-banner">
+    <div class="container">
+      <p class="section-label" style="margin-bottom:12px;">Ready to Work Together?</p>
+      <h2>Let's Build Something Together</h2>
+      <p>Looking for a credible Senegal local partner, a trusted technical co-executor, or an independent subsurface advisor? We're ready.</p>
+      <div class="cta-buttons">
+        <a href="contact.html" class="btn btn-gold">Get In Touch</a>
+        <a href="about.html" class="btn btn-outline">About EPC EnergeX</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo logo-footer" style="margin-bottom:14px;">
+                <div class="logo-wordmark">
+              <div class="logo-brand-name"><span class="epc-part">EPC</span> EnergeX</div>
+              <div class="logo-brand-sub">Petroleum Consulting</div>
+              <div class="logo-tagline">Driven by Energy, Fueling Growth, Inspiring Success</div>
+            </div>
+          </div>
+          <p>EPC EnergeX Petroleum Consulting is an oil, gas and energy advisory firm with deep upstream expertise and firsthand experience across Senegal's most significant assets. Your trusted partner for complex energy engagements.</p>
+          <p style="margin-top:10px; color: rgba(255,255,255,0.4); font-size:0.82rem;">Upstream Expertise &bull; Open to International Engagements</p>
+        </div>
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="mailto:energex.epc@gmail.com">energex.epc@gmail.com</a>
+          <a href="tel:+14695787906">+1 469 578 7906</a>
+          <a href="tel:+221773856735">+221 77 385 67 35</a>
+          <a href="https://linkedin.com/in/modou-mbackéfall" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2025 EPC EnergeX Petroleum Consulting. All rights reserved.</span>
+        <span>Driven by Energy, Fueling Growth, Inspiring Success</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
